@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "name": "Metro + walk",
+      "minutes": 55,
+      "cost": 12,
+      "buffer_min": 35,
+      "comfort": 7
+    },
+    {
+      "name": "Bus direct",
+      "minutes": 70,
+      "cost": 8,
+      "buffer_min": 20,
+      "comfort": 6
+    },
+    {
+      "name": "Taxi to Gate C",
+      "minutes": 35,
+      "cost": 48,
+      "buffer_min": 45,
+      "comfort": 9
+    },
+    {
+      "name": "Bike + park",
+      "minutes": 40,
+      "cost": 2,
+      "buffer_min": 30,
+      "comfort": 5
+    }
+  ]
+}
